@@ -1,0 +1,18 @@
+name = "dpd_two_questions"
+version = "0.1.0"
+defaultTargets = ["DPDSets"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "DPDSets"
+globs = ["DPDSets.+"]
