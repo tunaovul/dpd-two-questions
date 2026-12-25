@@ -38,9 +38,9 @@ Question 2 of the sheet and Problem 4.8.3 ask the same question. The cycles $C_n
 
 **Theorem B.** The answer to Problem 4.8.1 is no, in the following senses.
 
-1. The graph $G_7$ of Section 3.1 has $7$ vertices, diameter $3$ and $\varrho(G_7)=4$. By exhaustive enumeration, $7$ is the least order of a DPD-graph with at least one edge and $\varrho>\operatorname{diam}$.
-2. For every $L\ge6$ there is a DPD-graph $H_L$ with $\operatorname{diam}(H_L)=L+4$ and $\varrho(H_L)=2L-5$.
-3. For every $h\ge4$ and every even $L\ge6$ there is a DPD-graph $G(h,L)$ with $\operatorname{diam}=L+2h$ and $\varrho=L\lfloor h/2\rfloor$. With $L=2h$ the diameter is $d=4h$ and $\varrho\ge d(d-4)/16$.
+1. The graph $G_7$ of Section 3.1 has $7$ vertices, diameter $3$ and $\varrho(G_7)=4$. By exhaustive enumeration, $7$ is the least order of a DPD-graph with at least one edge and $\varrho>\mathrm{diam}$.
+2. For every $L\ge6$ there is a DPD-graph $H_L$ with $\mathrm{diam}(H_L)=L+4$ and $\varrho(H_L)=2L-5$.
+3. For every $h\ge4$ and every even $L\ge6$ there is a DPD-graph $G(h,L)$ with $\mathrm{diam}=L+2h$ and $\varrho=L\lfloor h/2\rfloor$. With $L=2h$ the diameter is $d=4h$ and $\varrho\ge d(d-4)/16$.
 4. For every $b\ge1$ the regular graph $C_L\square K_{2^b}$ with $L=13(6b+3)$ is a twin-free DPD-graph with diameter $39b+20$ and $\varrho\ge 2^b-1$. So twins are not needed for unbounded excess or ratio (the excess is positive from $b=9$ on), and $\varrho$ can grow exponentially in the diameter. In the other direction $\varrho\le 2^{d-1}$ for every DPD-graph of diameter $d\ge1$.
 
 A remark on the literal statement of Problem 4.8.1. The one-vertex graph $K_1$ has diameter $0$, and its only nonempty vertex set is a DPD-set of size $1$. Under our nonempty-set convention $K_1$ is a trivial exception. We consider positive diameter below.
@@ -133,7 +133,7 @@ An exhaustive check shows that the DPD-sets of size $4$ are exactly $\lbrace 0,2
 
 **Diameter three allows at most four markers.** In any graph of diameter $3$, every DPD-set has at most $4$ elements, so $G_7$ attains the largest possible value. This also follows from [GJ11, Theorem 2.5] and is the case $d=3$ of Proposition 10. Indeed, let $|M|\ge2$. Each marker pattern is $\lbrace 0\rbrace$ together with a nonempty subset of $\lbrace 1,2,3\rbrace$. If some marker $a$ sees all other markers at one distance $\alpha$, then every marker pattern contains $\alpha$, and there are only $4$ subsets of $\lbrace 1,2,3\rbrace$ containing $\alpha$. Otherwise every marker pattern contains at least two of $1,2,3$, and again there are only $4$ such subsets.
 
-**Census.** By exhaustive enumeration (Section 5), on orders $2$ to $6$ every connected DPD-graph has $\varrho\le\operatorname{diam}$. On $7$ vertices there are $99$ DPD-graphs up to isomorphism, and exactly $4$ of them have $\varrho>\operatorname{diam}$, all with diameter $3$ and $\varrho=4$. On $8$ vertices there are $760$ DPD-graphs, and $59$ of them have $\varrho>\operatorname{diam}$, always with $\varrho=\operatorname{diam}+1$: $45$ with $(\operatorname{diam},\varrho)=(3,4)$ and $14$ with $(4,5)$. Twins are not needed. One of the four examples on $7$ vertices is already twin-free, the graph with edges $01, 04, 12, 14, 15, 23, 26, 34, 56$, which has diameter $3$ and the unique DPD-set $\lbrace 0,1,3,6\rbrace$. On $8$ vertices $27$ of the $59$ have no pair of twins ($`23`$ with $`(3,4)`$ and $`4`$ with $`(4,5)`$), for example the graph with edges $01, 07, 12, 13, 14, 36, 37, 45, 57$ (diameter $3$, $\varrho=4$). If $K_1$ is counted, the totals through order $7$ are $123$ DPD-graphs and $5$ with $\varrho>\operatorname{diam}$.
+**Census.** By exhaustive enumeration (Section 5), on orders $2$ to $6$ every connected DPD-graph has $\varrho\le\mathrm{diam}$. On $7$ vertices there are $99$ DPD-graphs up to isomorphism, and exactly $4$ of them have $\varrho>\mathrm{diam}$, all with diameter $3$ and $\varrho=4$. On $8$ vertices there are $760$ DPD-graphs, and $59$ of them have $\varrho>\mathrm{diam}$, always with $\varrho=\mathrm{diam}+1$: $45$ with $(\mathrm{diam},\varrho)=(3,4)$ and $14$ with $(4,5)$. Twins are not needed. One of the four examples on $7$ vertices is already twin-free, the graph with edges $01, 04, 12, 14, 15, 23, 26, 34, 56$, which has diameter $3$ and the unique DPD-set $\lbrace 0,1,3,6\rbrace$. On $8$ vertices $27$ of the $59$ have no pair of twins ($`23`$ with $`(3,4)`$ and $`4`$ with $`(4,5)`$), for example the graph with edges $01, 07, 12, 13, 14, 36, 37, 45, 57$ (diameter $3$, $\varrho=4$). If $K_1$ is counted, the totals through order $7$ are $123$ DPD-graphs and $5$ with $\varrho>\mathrm{diam}$.
 
 ### 3.2 Twins and blow-ups
 
@@ -149,7 +149,7 @@ This is the DPD analogue of the standard fact that every resolving set meets eve
 
 1. each pair $\lbrace m,m^{\ast}\rbrace$ is a pair of nonadjacent twins
 2. $d_{T^M}(a,b)=d_T(\pi a,\pi b)$ whenever $\pi a\ne\pi b$, and $d_{T^M}(m,m^{\ast})=2$
-3. $\operatorname{diam}(T^M)=\max(2,\operatorname{diam}T)$
+3. $\mathrm{diam}(T^M)=\max(2,\mathrm{diam}T)$
 4. with $M$ viewed as a subset of $V(T^M)$, $f_M(v)$ is the same in $T^M$ as in $T$ for $v\in V(T)$, and $f_M(m^{\ast})=(f_M(m)\setminus\lbrace 0\rbrace)\cup\lbrace 2\rbrace$
 
 *Proof.* Item 1 holds because adjacency depends only on $\pi$ and $T$ has no loops. Since $\pi$ maps edges to edges, a walk of $T^M$ projects to a walk of $T$ of the same length, so $d_T(\pi a,\pi b)\le d_{T^M}(a,b)$. If $\pi a\ne\pi b$, a shortest path $\pi a=u_0,u_1,\dots,u_\ell=\pi b$ of $T$ with $\ell\ge1$ lifts to the path $a,u_1,\dots,u_{\ell-1},b$ of $T^M$. The vertices $m$ and $m^{\ast}$ are nonadjacent and have a common neighbour (any neighbour of $m$ in $T$), so their distance is $2$. Items 3 and 4 follow from item 2. $\square$
@@ -204,7 +204,7 @@ If $v$ and $w$ lie in columns $k\ge1$, they have the same depth, the same top an
 
 Let $v$ lie in column $0$. By Lemma 7, $F(v)=\lbrace |x-e|\rbrace\cup[x+3,x+L+e]$ for an original at depth $x$, and $F(v)=\lbrace 2\rbrace\cup[e+3,L+2e]$ for the copy of $(0,e)$, where we put $x=e$. These patterns have no gap, at most one element below $x+3$, and that element has the parity of $x$. Suppose $w$ lies in column $k\ge1$ at depth $z$. Since $F(w)$ has no gap, $k\le L/2$, and equal tops give $z=x+k$. The elements of $F(w)$ below $z+3$ are local, so they all have the parity of $z$. If $k\ge2$, then $x+3$ and $x+4$ lie in $F(v)$ and are below $z+3$, so both would be local values of $w$, which is impossible by parity. If $k=1$, then $z=x+1$, and $w$ has a local value of the parity of $x+1$ that is less than $z+2=x+3$, namely $|z-2|$ for an original (note $z\ge1$) or $2$ for a copy. But $F(v)$ has no element of the parity of $x+1$ below $x+3$. So $w$ lies in column $0$ as well. In column $0$ the tops $x+L+e$ separate different depths, and at depth $e$ the marker and its copy differ by $0$. So $v=w$. $\square$
 
-With $L=2h$ we get $d=4h$ and $\varrho=2h\lfloor h/2\rfloor\ge h(h-1)=d(d-4)/16$, so $\varrho/\operatorname{diam}\ge(h-1)/4$ is unbounded. Already $h=4$ gives $\varrho-\operatorname{diam}=2L-(L+8)=L-8$.
+With $L=2h$ we get $d=4h$ and $\varrho=2h\lfloor h/2\rfloor\ge h(h-1)=d(d-4)/16$, so $\varrho/\mathrm{diam}\ge(h-1)/4$ is unbounded. Already $h=4$ gives $\varrho-\mathrm{diam}=2L-(L+8)=L-8$.
 
 The parity of $L$ matters. For $L=2r+1\ge7$ the right runs in columns $r,r+1$ give $[3,r+1+e]$ and $[3,r+e]$ respectively. In the latter column the left side adds the last value $r+1+e$, and neither profile extends farther. Both columns have local marked depths $E$, so their spine vertices collide. Any set of size $Lq$ satisfying Lemma 3 is obtained by independent twin swaps from this one, hence also fails. Larger sets are not excluded.
 
@@ -217,7 +217,7 @@ Take $h=2$ and write $s_k,a_k,b_k$ for the vertices of column $k$ at depths $0,1
 
 So $|M_L|=1+2(L-5)+1+3=2L-5$, and $H_L$, the blow-up at $M_L$, has $5L-2$ vertices and diameter $L+4$.
 
-**Theorem 8.** For every $L\ge6$, $\varrho(H_L)=2L-5$. So $\varrho(H_L)-\operatorname{diam}(H_L)=L-9$.
+**Theorem 8.** For every $L\ge6$, $\varrho(H_L)=2L-5$. So $\varrho(H_L)-\mathrm{diam}(H_L)=L-9$.
 
 By Corollary 5 it suffices to show that $M_L$ is a DPD-set of $H_L$. For $6\le L\le 11$ this is a finite check, done by two separate programs (Section 5). The proof for $L\ge12$ is a case analysis of the same kind as for $G(h,L)$, with signatures $F\cap[0,5]$ in place of the parity reading. It is given in Appendix A. Theorem 8 is not needed for the unboundedness statements. Theorem 6 already gives unbounded excess for $h=4$ and even $L\to\infty$, and unbounded ratio for $L=2h$ and $h\to\infty$.
 
@@ -229,13 +229,13 @@ Both blow-up families get their lower bound from twins. The regular graphs of Th
 
 *Proof.* Theorem 1 applies with $H=K_m$, $D=1$ and $\lceil\log_2 m\rceil=b$, and $L=13(6b+3)$ is exactly the length used there (Section 2.2). So the marker set $M$ of Theorem 1 is a DPD-set. It has $4(m+bm/2)=2^{b+1}(b+2)$ elements, since $B_0$ has $m$ labels and each $B_t$ with $t\ge1$ has $m/2$.
 
-The length $L$ is odd, so the cycle has diameter $(L-1)/2=39b+19$, and the product metric adds $\operatorname{diam}K_m=1$. This gives $\operatorname{diam}X=39b+20$.
+The length $L$ is odd, so the cycle has diameter $(L-1)/2=39b+19$, and the product metric adds $\mathrm{diam}K_m=1$. This gives $\mathrm{diam}X=39b+20$.
 
 For the lower bound let $S$ be a DPD-set and suppose that two labels $i\ne j$ occur in no vertex of $S$. Interchanging the labels $i$ and $j$ in every layer, $(x,i)\leftrightarrow(x,j)$, is an automorphism of $X$ that fixes every vertex of $S$. So $(x,i)$ and $(x,j)$ have the same pattern, which is impossible. Hence $S$ uses at least $m-1$ labels and $|S|\ge m-1$. The same argument shows that every resolving set of $X$ has at least $m-1$ elements.
 
 For twin-freeness take distinct vertices $(x,i)$ and $(y,j)$. If $i\ne j$, a vertex with label $i$ is adjacent to $(y,j)$ only if its cycle coordinate is $y$. Since $L\ge3$, at most one of $x+1,x-1$ equals $y$, so one of the neighbours $(x\pm1,i)$ of $(x,i)$ is not adjacent to $(y,j)$, and it differs from $(y,j)$. If $i=j$, then $x\ne y$. For a label $t\ne i$ the vertex $(x,t)$ is a neighbour of $(x,i)$ but not of $(y,i)$, whose only neighbour with label $t$ is $(y,t)$. In both cases a third vertex distinguishes the open neighbourhoods away from the pair, so the two vertices are not twins. $\square$
 
-With $d=39b+20$ this gives $\varrho\ge 2^{(d-20)/39}-1$ along the subsequence, so both $\varrho-\operatorname{diam}$ and $\varrho/\operatorname{diam}$ are unbounded on twin-free graphs. No formula for $\varrho(X)$ is needed. The excess is positive from $b=9$ on, where $\varrho\ge511$ and the diameter is $371$. The program `q2_twinfree_growth.py` checks regularity, the diameter, twin-freeness and the DPD-set by BFS for $b=1,2,3$, together with the label swap on random marker sets.
+With $d=39b+20$ this gives $\varrho\ge 2^{(d-20)/39}-1$ along the subsequence, so both $\varrho-\mathrm{diam}$ and $\varrho/\mathrm{diam}$ are unbounded on twin-free graphs. No formula for $\varrho(X)$ is needed. The excess is positive from $b=9$ on, where $\varrho\ge511$ and the diameter is $371$. The program `q2_twinfree_growth.py` checks regularity, the diameter, twin-freeness and the DPD-set by BFS for $b=1,2,3$, together with the label swap on random marker sets.
 
 **Proposition 10.** Let $G$ be a graph of diameter $d\ge1$. Every DPD-set of $G$ has at most $2^{d-1}$ elements. In particular $\varrho(G)\le 2^{d-1}$ for every DPD-graph of diameter $d\ge1$.
 
@@ -256,7 +256,7 @@ Proposition 10 also gives [GJ11, Theorem 2.13] directly. If $G$ is $r$-regular o
 
 The scripts are in the folder [`programs/`](programs/) of this repository. They are internal checks written by AI systems. They use only the Python standard library, except `q2_cubic14.py` and `census8_check.py`, which need numpy and networkx, and `crosscheck.py`, which needs networkx. Each was run with `python3 -I -B` (Python 3.13.15, numpy 2.5.5, networkx 3.7) on 19 December 2026 and finished in under 15 seconds. Graph tests generally use BFS and compare sets or their bit masks. The modular test is arithmetic. The 14-vertex search uses Floyd–Warshall and masks for the minimum, with BFS for one witness. The larger profile sweep uses the defining formula. Every script ends with assertions on the facts it checks.
 
-The census in `p481_census.py` builds all connected graphs of each order from scratch. It adds every missing edge to each representative with one edge fewer, takes an exact canonical form by sorting vertices by three invariants and trying every permutation within blocks of equal invariants, and checks that the sum of $n!/|\operatorname{Aut}|$ over each edge count equals the labelled count before the connectivity filter. The Appendix A tables are transcribed in `HL_tables.md`, and `p481_families.py` reads that copy. `crosscheck.py` reads the tables from this note itself. For $6\le L\le11$ the programs find $28, 33, 38, 43, 48, 53$ distinct patterns in $H_L$, equal to the orders $5L-2$.
+The census in `p481_census.py` builds all connected graphs of each order from scratch. It adds every missing edge to each representative with one edge fewer, takes an exact canonical form by sorting vertices by three invariants and trying every permutation within blocks of equal invariants, and checks that the sum of $n!/|\mathrm{Aut}|$ over each edge count equals the labelled count before the connectivity filter. The Appendix A tables are transcribed in `HL_tables.md`, and `p481_families.py` reads that copy. `crosscheck.py` reads the tables from this note itself. For $6\le L\le11$ the programs find $28, 33, 38, 43, 48, 53$ distinct patterns in $H_L$, equal to the orders $5L-2$.
 
 | Program | What it checks | Time |
 |---|---|---|
@@ -267,7 +267,7 @@ The census in `p481_census.py` builds all connected graphs of each order from sc
 | `q2_prism11.py` | the cubic prism $C_{11}\square K_2$ on $22$ vertices with a DPD-set of size $4$ | under 1 s |
 | `q2_cubic14.py` | a seeded random search that finds a $14$-vertex cubic DPD-graph with $\varrho=5$ and rechecks it by BFS | under 1 s |
 | `p481_g7_bfs.py` | $G_7$: diameter $3$, no DPD-set of size at most $3$, the two DPD-sets of size $4$ | under 1 s |
-| `p481_census.py` | all connected graphs on $1$ to $8$ vertices, generated from scratch with an exact canonical form and checked against the labelled counts. Every nonempty subset is tested. Reports the $(\operatorname{diam},\varrho)$ distribution and twin-free cases | 8 s |
+| `p481_census.py` | all connected graphs on $1$ to $8$ vertices, generated from scratch with an exact canonical form and checked against the labelled counts. Every nonempty subset is tested. Reports the $(\mathrm{diam},\varrho)$ distribution and twin-free cases | 8 s |
 | `p481_lemmas.py` | Lemmas 3 and 4 on all connected bases of order $2$ to $6$ and every choice of vertices to double | 13 s |
 | `p481_families.py` | $G(h,L)$ for $88$ parameter pairs, Lemma 7 for $4\le h\le20$ and even $6\le L\le60$, collisions for odd $L$, and $H_L$ for $6\le L\le120$ including every profile and the tables of Appendix A (read from `HL_tables.md`) | 3 s |
 | `p481_HL_check.py 6 40` | $H_L$ for $6\le L\le40$ with the separate verifier `dpd_481_blowup_verify.py` (twin pairs, diameter, injectivity) | under 1 s |
@@ -288,7 +288,7 @@ Closest results:
 
 - [GJ11, Theorem 2.13]: an $r$-regular graph on $p\ge4$ vertices with $r\ge\lceil p/2\rceil$ is not a DPD-graph. Remark 2.14 there notes that $C_7$ is a regular DPD-graph. Our graphs have degree far below half the order, so there is no conflict. [GJ11, Theorem 2.5] bounds DPD-sets in diameter $3$ by $4$, which $G_7$ attains.
 - [GJJ10]: no DPD-set of size $2$, $C_n$ is a DPD-graph if and only if $n\ge7$ (with a DPD-set of size $3$), and results on complete and complete bipartite graphs.
-- In the families with a computed DPD-number that are visible in the material we consulted (paths, cycles, grids and a cycle with a pendant path), $\varrho\le\operatorname{diam}$ at positive diameter.
+- In the families with a computed DPD-number that are visible in the material we consulted (paths, cycles, grids and a cycle with a pendant path), $\varrho\le\mathrm{diam}$ at positive diameter.
 - Multiset dimension and identification colourings use the multiset of distances. Equal distance multisets have equal supports, so a DPD-set also distinguishes by multisets, and nonexistence results there transfer to DPD-sets. Our graphs are Cartesian products, and for $C_{195}\square K_3$ with our markers the patterns are distinct as sets and as multisets. In the strong product $C_L\boxtimes K_m$ all vertices of one cycle layer have the same closed neighbourhood. For $m\ge3$ two of them share marker status and can be interchanged preserving the marker set, so even multisets fail there.
 
 Not read in full. These are the main remaining priority risk.
